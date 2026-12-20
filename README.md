@@ -35,4 +35,4 @@ Rebuilt the brand identity for two products, designed flows, prototypes and Figm
 
 ## Elsewhere
 
-[Behance](https://www.behance.net/vivekgupta143) · [LinkedIn](https://www.linkedin.com/in/vivek-kumar-9641312a8) · [Instagram](https://www.instagram.com/16__vivek__) · [Email](mailto:vivekgupta9661@gmail.com)
+[Behance](https://www.behance.net/vivekgupta143) · [LinkedIn](https://www.linkedin.com/in/vivek-kumar-9641312a8) · [Instagram](https://www.instagram.com/__vivid.vivek__) · [Email](mailto:vivekgupta9661@gmail.com)
